@@ -1,7 +1,6 @@
-
 services:
   - type: web
-    name: zerox-karaoke-ai
+    name: zerox-karaoke
     runtime: python
     plan: standard
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt

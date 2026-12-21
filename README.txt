@@ -1,23 +1,17 @@
-ZERØX KARAOKE AI
+ZERØX KARAOKE - Online Demucs Website
 
-ဒီ project မှာ Demucs AI (htdemucs) ကိုသုံးပြီး မူရင်းသီချင်းကို
-Instrumental (no_vocals) နဲ့ Vocals အဖြစ် ခွဲပေးပါတယ်။
+ဒီ project က ONLINE server ပေါ်မှာ Demucs နဲ့ အဆိုတော်အသံဖယ်ပေးပါတယ်။
+Offline မဟုတ်ပါ။ သီချင်းဖိုင်ကို server သို့ upload လုပ်ရပါမယ်။
 
-LOCAL TEST:
-1) Python 3.10-3.12 အသုံးပြုရန် အကြံပြုသည်။
-2) pip install -r requirements.txt
-3) uvicorn server:app --host 0.0.0.0 --port 8000
-4) Browser မှ http://127.0.0.1:8000 ကိုဖွင့်ပါ။
+GitHub:
+1. ZIP ကိုဖြည်ပါ။
+2. အထဲကဖိုင်အားလုံးကို GitHub repository root ထဲတင်ပါ။
+3. Render မှာ New + > Blueprint ကိုရွေးပြီး repository ချိတ်ပါ။
+4. Render က render.yaml ကိုဖတ်ပြီး service တည်ဆောက်ပါ။
+5. Build ပြီးနောက် Render ပေးတဲ့ URL ကိုဖွင့်ပါ။
 
-RENDER:
-- Render မှာ Python Web Service အသစ်တစ်ခုဖန်တီးပြီး ဒီ project ကို GitHub သို့တင်ပါ။
-- Build: pip install -r requirements.txt
-- Start: uvicorn server:app --host 0.0.0.0 --port $PORT
-- AI model ပထမဆုံးအကြိမ် download လုပ်ရပြီး disk/RAM/CPU အများကြီးလိုနိုင်သည်။
-- Render Free instance သည် RAM/disk/processing ကန့်သတ်ချက်ကြောင့် မလုံလောက်နိုင်ပါ။
-- ပထမ request တွင် model download ကြောင့် ကြာနိုင်သည်။ Production အတွက် persistent disk နှင့် RAM လုံလောက်သော paid instance လိုနိုင်သည်။
-
-SECURITY / LIMITATIONS:
-- ဒီ demo က login မပါသေးပါ။ Public deployment တွင် upload size limit, authentication,
-  rate limiting, job cleanup, persistent storage တို့ ထပ်ထည့်သင့်သည်။
-- Audio separation သည် AI ခန့်မှန်းမှုဖြစ်၍ vocal အနည်းငယ်ကျန်နိုင်သည်။
+မှတ်ချက်:
+- Demucs model ပထမဆုံး run မှာ download လုပ်နိုင်ပြီး server disk/RAM/CPU လိုအပ်ပါတယ်။
+- Render Standard သို့မဟုတ် ပိုမြင့်တဲ့ memory ပါသော instance ကိုသုံးပါ။
+- သီချင်းတစ်ပုဒ်ခွဲဖို့ အချိန်ကြာနိုင်ပါတယ်။
+- Service ကို public ထားပါက တခြားသူတွေလည်း upload လုပ်နိုင်သဖြင့် production အတွက် login/usage limits ထည့်သင့်ပါတယ်။
